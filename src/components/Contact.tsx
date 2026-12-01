@@ -12,7 +12,7 @@ export function Contact() {
 
   const [error, setError] = useState(false);
 
-  // Formular wird über formsubmit.co an das Postfach weitergeleitet (kein eigener Server nötig).
+  // Formular geht an public/kontakt.php (Versand per SMTP über das Postfach, Zugangsdaten in kontakt-config.php auf dem Server).
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSending(true);
@@ -21,7 +21,7 @@ export function Contact() {
     const data: Record<string, FormDataEntryValue> = Object.fromEntries(new FormData(form).entries());
     data._subject = `Neue Anfrage über weborbit.at von ${data.name ?? ""}`;
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+      const res = await fetch("/kontakt.php", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(data),

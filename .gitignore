@@ -11,3 +11,7 @@ _backup-vor-github/
 
 # fertiges Upload-Paket für Hostinger
 weborbit-upload.zip
+
+# Zugangsdaten fuer den Mailversand – nur auf dem Server
+kontakt-config.php
+public/kontakt-config.php
