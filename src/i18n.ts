@@ -174,8 +174,8 @@ const de = {
     "p3": "Du bekommst jemanden, der Code, Design und Hosting in einer Hand hält. Und der den Satz ernst meint: Es dreht sich alles um die Website.",
     "facts": [
       {
-        "n": "10 J.",
-        "l": "am Bau von Websites"
+        "n": "Seit 2019",
+        "l": "baue ich Websites"
       },
       {
         "n": "14 Tage",
@@ -453,7 +453,7 @@ const en: Dict = {
     "p3": "You get someone who holds code, design and hosting in one hand. And who means the line: everything revolves around the website.",
     "facts": [
       {
-        "n": "10 yrs",
+        "n": "Since 2019",
         "l": "building websites"
       },
       {

@@ -8,3 +8,6 @@ dist/
 src/Claude outputs/
 web-developer-subscription-website (1)/
 _backup-vor-github/
+
+# fertiges Upload-Paket für Hostinger
+weborbit-upload.zip
