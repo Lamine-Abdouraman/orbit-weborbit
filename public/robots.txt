@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weborbit.at/sitemap.xml

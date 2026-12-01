@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env*
+
+# alte Build-Archive und Vorgängerversion – nicht Teil des Projekts
+src/Claude outputs/
+web-developer-subscription-website (1)/
+_backup-vor-github/
